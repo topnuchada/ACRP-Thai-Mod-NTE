@@ -14,7 +14,7 @@
 สรุปเป็นข้อความ:
 
 1. **สู้ตามปกติ** ตี ใช้สกิล หลบสวน หรือ Parry เพื่อสะสมเกจ Esper Cycle
-2. **เกจเต็ม** รูปตัวละครที่ธาตุเข้าคู่กับตัวปัจจุบันได้จะเรืองแสง
+2. **เกจเต็ม** รูปตัวละครที่เรืองแสงคือตัวที่ "ส่งต่อ" ได้ (สลับไปแล้วเกิดปฏิกิริยากับตัวที่เรากำลังควบคุม)
 3. **กดสลับไปตัวที่เรืองแสง** Esper Cycle เกิดตอนกดสลับ ตัวที่เข้ามาจะออกสกิลเปิดตัว
 4. **เอฟเฟกต์ทำงาน** สู้ต่อและสะสมเกจรอบใหม่
 
@@ -70,5 +70,7 @@
 - [nte.wiki: Esper Cycle](https://nte.wiki/guides/esper-cycle/)
 - [GameWith: Cycle Intensity](https://gamewith.net/nte/76296) และ [Combat Guide](https://gamewith.net/nte/74119)
 - [Genshin-Builds: Combat guide](https://genshin-builds.com/en/neverness-to-everness/blog/nte-combat-guide-parrying-esper-cycles)
+
+ภาพแถบรูปตัวละครในไกด์ตัดมาจากเกม Neverness to Everness ลิขสิทธิ์ภาพเป็นของผู้พัฒนาและผู้จัดจำหน่ายเกม
 
 ชื่อศัพท์ในเกม (Remora, Blossom, Hexed ฯลฯ) คงเป็นภาษาอังกฤษตามเวอร์ชันสากล เพื่อให้ค้นหาไกด์อื่นต่อได้
