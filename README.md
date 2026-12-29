@@ -16,7 +16,7 @@ https://github.com/topnuchada/ACRP-Thai-Mod-NTE/releases/latest
 
 ## ไกด์ภาษาไทย
 
-- [ไกด์ตัวละคร](docs/character-guides/README.md): จัดทีม วนลูป Arc และตลับ (ตอนนี้มี Nitsa, Shinku, Exe และ Zankou)
+- [ไกด์ตัวละคร](docs/character-guides/README.md): จัดทีม วนลูป Arc และตลับ (ตอนนี้มี Nitsa, Shinku, Exe, Zankou และ Akane)
 - [Esper Cycle สำหรับผู้เล่นใหม่](docs/esper-cycle/README.md): เกิดจังหวะไหน และธาตุไหนต่อกับธาตุไหนได้
 
 ---
