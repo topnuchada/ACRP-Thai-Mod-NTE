@@ -14,6 +14,7 @@
 | [Hotori](hotori/README.md) | จัดทีม, วนลูป, Arc และตลับ | 1.6 | 29 ธ.ค. 2026 |
 | [Lacrimosa](lacrimosa/README.md) | จัดทีม, วนลูป, Arc และตลับ | 1.6 | 29 ธ.ค. 2026 |
 | [Chiz](chiz/README.md) | จัดทีม, วนลูป, Arc และตลับ | 1.6 | 29 ธ.ค. 2026 |
+| [Baicang](baicang/README.md) | จัดทีม, วนลูป, Arc และตลับ | 1.6 | 29 ธ.ค. 2026 |
 
 ผู้เล่นใหม่อ่าน [Esper Cycle](../esper-cycle/README.md) ก่อนได้ จะเข้าใจ ในไกด์ง่ายขึ้น
 
