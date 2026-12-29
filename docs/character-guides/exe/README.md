@@ -17,5 +17,9 @@
 ## เครดิตและแหล่งอ้างอิง
 
 - [Prydwen](https://www.prydwen.gg/neverness-to-everness/characters/exe): ค่า Arc และตลับ ผลคำนวณของ Exe ทำไว้ตั้งแต่เวอร์ชัน 1.5
+- [ntebuild](https://www.ntebuild.com/best-teams) และ [icy-veins](https://www.icy-veins.com/): เทียบทีมและปลุกพลัง
+- [GameWith](https://gamewith.jp/nte/590481) (ญี่ปุ่น): เทียบทีมและปลุกพลัง
+- You Xue Luo Er (尤雪落儿): [ทีมและปลุกพลัง](https://www.taptap.cn/moment/875122838418228627) (จีน)
+- [Inven](https://www.inven.co.kr/board/nte/6518/415) (เกาหลี): เทียบทีม ลูป และปลุกพลัง
 
 ภาพตัวละครและไอคอนมาจากเกม Neverness to Everness ลิขสิทธิ์ภาพเป็นของผู้พัฒนาและผู้จัดจำหน่ายเกม

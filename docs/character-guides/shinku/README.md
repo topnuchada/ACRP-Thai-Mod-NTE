@@ -19,6 +19,10 @@
 ## เครดิตและแหล่งอ้างอิง
 
 - [Prydwen](https://www.prydwen.gg/neverness-to-everness): ค่า Arc และตลับ ผลคำนวณของ Shinku ทำไว้ตั้งแต่เวอร์ชัน 1.2
+- [Mobalytics](https://mobalytics.gg/neverness-to-everness/teams) และ [ntebuild](https://www.ntebuild.com/best-teams): เทียบทีมและค่าที่เน้น
+- [GameWith](https://gamewith.jp/nte/562926) และ [AppMedia](https://appmedia.jp/?p=80067196) (ญี่ปุ่น): เทียบทีมและค่าที่เน้น
+- You Xue Luo Er (尤雪落儿): [ทีม](https://news.qq.com/rain/a/20261104A0EQWD00), [ลูป](https://news.qq.com/rain/a/20261107A0D80900) (จีน)
+- [Inven](https://www.inven.co.kr/board/nte/6518/398) และ [Arca Live](https://arca.live/b/nevernesstoeverness/189799367) (เกาหลี): เทียบทีมและลูป
 - ภาพการเล่นในหน้า "เล่นทีละภาพ" มาจากคลิปที่ผู้จัดทำเล่นเอง
 
 ภาพตัวละครและไอคอนมาจากเกม Neverness to Everness ลิขสิทธิ์ภาพเป็นของผู้พัฒนาและผู้จัดจำหน่ายเกม
