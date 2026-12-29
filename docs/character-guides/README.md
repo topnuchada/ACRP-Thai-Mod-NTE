@@ -10,6 +10,7 @@
 | [Zankou](zankou/README.md) | จัดทีม, วนลูป, Arc และตลับ | 1.6 | 29 ธ.ค. 2026 |
 | [Akane](akane/README.md) | จัดทีม, วนลูป, Arc และตลับ | 1.6 | 29 ธ.ค. 2026 |
 | [Chaos](chaos/README.md) | จัดทีม, วนลูป, Arc และตลับ | 1.6 | 29 ธ.ค. 2026 |
+| [Nanally](nanally/README.md) | จัดทีม, วนลูป, Arc และตลับ | 1.6 | 29 ธ.ค. 2026 |
 
 ผู้เล่นใหม่อ่าน [Esper Cycle](../esper-cycle/README.md) ก่อนได้ จะเข้าใจคำว่า Nova ในไกด์ง่ายขึ้น
 
