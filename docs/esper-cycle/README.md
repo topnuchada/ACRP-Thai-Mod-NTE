@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../images/acrp-logo-white.png">
+    <img src="../images/acrp-logo-black.png" alt="ACRP Thai Localization" width="260">
+  </picture>
+</p>
+
 # คู่มือ Neverness to Everness (NTE) ภาษาไทย: Esper Cycle
 
 คู่มือสั้นๆ สำหรับผู้เล่นใหม่ อธิบายว่า **Esper Cycle คืออะไร เกิดตอนไหน** และควรรู้อะไรต่ออีกหลังเข้าใจพื้นฐาน

@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../images/acrp-logo-white.png">
+    <img src="../images/acrp-logo-black.png" alt="ACRP Thai Localization" width="260">
+  </picture>
+</p>
+
 # ไกด์ตัวละคร NTE ภาษาไทย
 
 รวมไกด์แยกตามตัวละคร กดชื่อเพื่อเปิดอ่าน

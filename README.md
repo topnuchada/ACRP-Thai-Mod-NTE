@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/acrp-logo-white.png">
+    <img src="docs/images/acrp-logo-black.png" alt="ACRP Thai Localization" width="340">
+  </picture>
+</p>
+
 # NTE[JP] — ACRP Thai Localization Project
 
 > ม็อดภาษาไทยแบบไม่เป็นทางการสำหรับ **Neverness to Everness (NTE)**  
