@@ -15,6 +15,9 @@
 | [Lacrimosa](lacrimosa/README.md) | จัดทีม, วนลูป, Arc และตลับ | 1.6 | 29 ธ.ค. 2026 |
 | [Chiz](chiz/README.md) | จัดทีม, วนลูป, Arc และตลับ | 1.6 | 29 ธ.ค. 2026 |
 | [Baicang](baicang/README.md) | จัดทีม, วนลูป, Arc และตลับ | 1.6 | 29 ธ.ค. 2026 |
+| [Haniel](haniel/README.md) | การปั้นตัวและจัดทีมสำหรับผู้เล่นใหม่, Arc และตลับ | 1.6 | 1 ม.ค. 2027 |
+| [Sakiri](sakiri/README.md) | การปั้นตัว, จัดทีม, วนสกิล, Arc และตลับ | 1.6 | 1 ม.ค. 2027 |
+| [Zero (MC)](zero/README.md) | การปั้นตัว, จัดทีม, วนสกิล, Arc และตลับ | 1.6 | 1 ม.ค. 2027 |
 
 ผู้เล่นใหม่อ่าน [Esper Cycle](../esper-cycle/README.md) ก่อนได้ จะเข้าใจ ในไกด์ง่ายขึ้น
 
