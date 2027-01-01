@@ -10,6 +10,8 @@
 
 ![ไกด์ Sakiri](images/sakiri-guide.png)
 
+![Arc และปลุกพลัง Sakiri](images/sakiri-arc-awakening.png)
+
 แนะนำ **A1 (ตำแหน่ง 4)** เพราะบัฟ ATK เพิ่มเป็นเท่าตัว ข้อที่ว่าเลเวลสกิล Q ไม่เพิ่มบัฟ มีแค่ icy-veins ที่ระบุไว้
 
 ## จัดทีม

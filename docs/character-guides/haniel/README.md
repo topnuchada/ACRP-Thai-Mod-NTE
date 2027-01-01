@@ -10,11 +10,15 @@
 
 ![ไกด์ Haniel สำหรับผู้เล่นใหม่](images/haniel-guide.png)
 
+![Arc และปลุกพลัง Haniel](images/haniel-arc-awakening.png)
+
 บัฟของ Haniel คิดจาก ATK พื้นฐาน คือ ATK ของตัวละครกับ ATK ของ Arc เท่านั้น จึงไม่ต้องฟาร์ม ATK% หรือค่ารองให้เธอ ปลุกพลังแนะนำตำแหน่ง 2 แล้ว 6
 
 ## จัดทีมกับ DPS ตัวไหนก็ได้
 
 ![จัดทีมกับ DPS ตัวไหนก็ได้ ไกด์ Haniel สำหรับผู้เล่นใหม่](images/haniel-team-building.png)
+
+![ทีมตัวอย่างของ Haniel](images/haniel-team-examples.png)
 
 สูตร 4 ช่อง ตารางธาตุ และลำดับกดเป็นการสรุปของไกด์นี้ จากข้อความสกิลในเกมและแหล่งอ้างอิงด้านล่าง
 
